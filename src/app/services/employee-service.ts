@@ -9,7 +9,7 @@ import { EmployeeDto } from '../models/employee.model';
 })
 export class EmployeeService {
 
-  private baseUrl = 'https://localhost:7164/api/employee';
+  private baseUrl = 'https://10.40.125.30:5002/api/employee';
 
   constructor(private http: HttpClient) { }
 

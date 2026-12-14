@@ -9,7 +9,7 @@ import { CommonDropdownDto } from '../models/commonDropdown.model';
 })
 export class CommonService {
  
-  private baseUrl = 'https://localhost:7164/api/common';
+  private baseUrl = 'https://10.40.125.30:5002/api/common';
 
   constructor(private http: HttpClient) {}
 
